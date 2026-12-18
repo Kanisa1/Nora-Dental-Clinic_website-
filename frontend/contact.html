@@ -8,6 +8,7 @@
     <title>Contact | Nora Dental Clinic</title>
     <link rel="icon" href="../assets/logo.png" type="image/png">
     <link rel="stylesheet" href="styles.css">
+    <script src="chat-knowledge.js" defer></script>
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -43,7 +44,7 @@
         <div class="contact-page-hero-inner">
           <div class="section-kicker"><span>01</span><span class="kicker-rule"></span><span>Contact Nora Dental Clinic</span></div>
           <h1 id="contact-page-title">Let’s talk about<br><em>your next visit.</em></h1>
-          <p>Want to request a visit? Preview the details we’ll need below. While online requests are being prepared, please call or email the clinic.</p>
+          <p>Want to request a visit? Choose a department or service, tell us how to reach you and share your preferred time. You can also call or email the clinic.</p>
           <div class="contact-page-actions">
             <a class="button" href="tel:+250798287919">
               Call the clinic
@@ -64,32 +65,57 @@
           </div>
 
           <div class="request-visit-card">
-            <div class="request-visit-status" role="status">
-              <strong>Online requests are not enabled yet.</strong>
-              <span>This form is a preview only. Your entries are not sent or stored. Please call or email the clinic to request a visit.</span>
+            <div class="request-visit-status" role="status" id="request-status">
+              <strong>Checking online appointment requests…</strong>
+              <span>If online requests are unavailable, please call or email the clinic.</span>
             </div>
-            <form class="request-visit-form" aria-label="Appointment request form preview">
-              <fieldset disabled>
+            <form class="request-visit-form" aria-label="Appointment request form" data-appointment-form>
+              <fieldset>
                 <legend class="visually-hidden">Appointment request details</legend>
                 <div class="request-form-grid">
                   <div class="request-form-field">
                     <label for="request-name">Your name</label>
-                    <input id="request-name" name="name" type="text" autocomplete="name" required>
+                    <input id="request-name" name="name" type="text" autocomplete="name" maxlength="100" required>
                   </div>
                   <div class="request-form-field">
                     <label for="request-contact">Phone number or email</label>
-                    <input id="request-contact" name="contact" type="text" autocomplete="off" required>
+                    <input id="request-contact" name="contact" type="text" autocomplete="email" maxlength="120" aria-describedby="request-contact-help" required>
+                    <small id="request-contact-help">Enter an email address or a phone number with country code if possible.</small>
                   </div>
                   <div class="request-form-field">
-                    <label for="request-service">Preferred service</label>
+                    <label for="request-service">Preferred service <span>(department)</span></label>
                     <select id="request-service" name="service" required>
-                      <option value="">Choose a preferred service</option>
-                      <option value="general-dental-consultations">General Dental Consultations</option>
-                      <option value="dental-examinations">Dental Examinations</option>
-                      <option value="preventive-dental-care">Preventive Dental Care</option>
-                      <option value="professional-teeth-cleaning">Professional Teeth Cleaning</option>
-                      <option value="restorative-dental-care">Restorative Dental Care</option>
+                      <option value="">Choose a department or service</option>
+                      <optgroup label="Departments">
+                        <option value="general-dentistry">General Dentistry</option>
+                        <option value="oral-maxillofacial-surgery">Oral and Maxillofacial Surgery</option>
+                        <option value="orthodontics">Orthodontic Dentistry</option>
+                        <option value="prosthodontics-implants">Prosthodontics</option>
+                        <option value="restorative-dental-care">Restorative and Cosmetic Dentistry</option>
+                      </optgroup>
+                      <optgroup label="Other services">
+                        <option value="general-dental-consultations">Consultations</option>
+                        <option value="dental-examinations">Dental Examinations</option>
+                        <option value="preventive-dental-care">Preventive Dental Care</option>
+                        <option value="professional-teeth-cleaning">Professional Teeth Cleaning</option>
+                        <option value="root-canal-pulp">Root Canal and Pulp Treatment</option>
+                        <option value="dental-implants">Dental Implants</option>
+                        <option value="dental-imaging">Dental Imaging</option>
+                        <option value="periodontal-treatment">Periodontal Treatment</option>
+                      </optgroup>
                     </select>
+                  </div>
+                  <div class="request-form-field">
+                    <label for="request-doctor">Preferred doctor <span>(optional)</span></label>
+                    <select id="request-doctor" name="doctor" aria-describedby="request-doctor-help">
+                      <option value="">Choose a doctor</option>
+                      <option value="no-preference">No preference</option>
+                      <option value="dr-b-barnabee">Dr. B. Barnabee</option>
+                      <option value="dr-ernest-hagenimana">Dr. Ernest HAGENIMANA</option>
+                      <option value="dr-uwiringirwa-bwiza-vanessa">Dr. Uwiringirwa Bwiza Vanessa</option>
+                      <option value="umutesi-emelyne">Dr. Umutesi Emelyne</option>
+                    </select>
+                    <small id="request-doctor-help">The clinic will confirm doctor availability.</small>
                   </div>
                   <div class="request-form-field">
                     <label for="request-date">Preferred date</label>
@@ -101,15 +127,19 @@
                   </div>
                   <div class="request-form-field request-form-field-wide">
                     <label for="request-note">Additional note <span>(optional)</span></label>
-                    <textarea id="request-note" name="note" rows="3" placeholder="Scheduling details only"></textarea>
+                    <textarea id="request-note" name="note" rows="3" maxlength="300" placeholder="Scheduling details only"></textarea>
                     <small>Please do not include symptoms, diagnoses or medical history.</small>
                   </div>
                 </div>
-                <div class="request-privacy-placeholder">
-                  <span class="request-privacy-mark" aria-hidden="true"></span>
-                  <p>A clinic-approved privacy notice and acknowledgement step will be provided before online requests are enabled.</p>
+                <div class="request-form-field request-honeypot" aria-hidden="true" hidden>
+                  <label for="request-website">Leave this field empty</label>
+                  <input id="request-website" name="website" type="text" tabindex="-1" autocomplete="off">
                 </div>
-                <button class="button request-submit" type="submit" disabled>Online requests coming soon</button>
+                <div class="request-privacy">
+                  <p id="request-privacy-notice"><strong>Privacy notice:</strong> The clinic uses your name, contact details and scheduling preferences to respond to your appointment request. Please do not include medical information. To ask about access, retention or deletion, contact <a href="mailto:norhadentalclinic@gmail.com">norhadentalclinic@gmail.com</a>.</p>
+                  <label for="request-privacy"><input id="request-privacy" name="privacy" type="checkbox" aria-describedby="request-privacy-notice" required> I have read this notice and agree to be contacted about this request.</label>
+                </div>
+                <button class="button request-submit" type="submit" disabled>Send appointment request</button>
               </fieldset>
             </form>
             <p class="request-visit-fallback">

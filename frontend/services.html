@@ -4,10 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#fbf8f4">
-    <meta name="description" content="Explore Nora Dental Clinic's dental consultations, examinations, preventive care, teeth cleaning and restorative dental care in Kigali.">
+    <meta name="description" content="Explore Nora Dental Clinic's departments and services in Kigali, including general dentistry, oral surgery, orthodontics, prosthodontics, restorative and cosmetic care, and dental imaging.">
     <title>Services | Nora Dental Clinic</title>
     <link rel="icon" href="../assets/logo.png" type="image/png">
     <link rel="stylesheet" href="styles.css">
+    <script src="chat-knowledge.js" defer></script>
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -64,40 +65,79 @@
         </div>
       </section>
 
+      <section class="services-departments" id="departments" aria-labelledby="departments-title">
+        <div class="services-list-inner">
+          <div class="services-list-heading">
+            <div>
+              <div class="section-kicker"><span>02</span><span class="kicker-rule"></span><span>Our departments</span></div>
+              <h2 id="departments-title">Our Dental Departments</h2>
+            </div>
+            <p>Explore the areas of care available at Nora Dental Clinic.</p>
+          </div>
+          <ul class="services-department-grid">
+            <li><a href="#general-dentistry"><span>01</span><strong>General Dentistry</strong><span aria-hidden="true">↗</span></a></li>
+            <li><a href="#oral-maxillofacial-surgery"><span>02</span><strong>Oral and Maxillofacial Surgery</strong><span aria-hidden="true">↗</span></a></li>
+            <li><a href="#orthodontics"><span>03</span><strong>Orthodontic Dentistry</strong><span aria-hidden="true">↗</span></a></li>
+            <li><a href="#prosthodontics-implants"><span>04</span><strong>Prosthodontics</strong><span aria-hidden="true">↗</span></a></li>
+            <li><a href="#restorative-cosmetic"><span>05</span><strong>Restorative and Cosmetic Dentistry</strong><span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </section>
+
       <section class="services-list-section" id="explore-services" aria-labelledby="explore-services-title">
         <div class="services-list-inner">
           <div class="services-list-heading">
             <div>
-              <div class="section-kicker"><span>02</span><span class="kicker-rule"></span><span>Our services</span></div>
+              <div class="section-kicker"><span>03</span><span class="kicker-rule"></span><span>Our services</span></div>
               <h2 id="explore-services-title">Explore Our Services</h2>
             </div>
-            <p>Our dental services are designed to support different oral health needs.</p>
+            <p>From routine visits to specialist care, explore the services available for different oral health needs.</p>
           </div>
           <ol class="services-grid">
-            <li class="service-card">
+            <li class="service-card" id="consultations">
               <span class="service-card-number">01</span>
-              <h3>General Dental Consultations</h3>
-              <p>Professional dental consultations to help assess your oral health, understand your concerns and discuss appropriate care options.</p>
+              <h3>Consultations</h3>
+              <p>General practitioner, specialist, dental and hygienist consultations, as well as follow-up visits.</p>
             </li>
-            <li class="service-card">
+            <li class="service-card" id="general-dentistry">
               <span class="service-card-number">02</span>
-              <h3>Dental Examinations</h3>
-              <p>Dental assessments to help evaluate the condition of your teeth and gums and identify concerns that may require attention.</p>
+              <h3>General Dentistry</h3>
+              <p>Dental examinations and preventive care; simple, complicated and pediatric tooth extractions; retained-root removal; scaling and polishing; and fluoride application.</p>
             </li>
-            <li class="service-card">
+            <li class="service-card" id="restorative-cosmetic">
               <span class="service-card-number">03</span>
-              <h3>Preventive Dental Care</h3>
-              <p>Guidance and preventive care aimed at maintaining good oral hygiene and supporting long-term dental health.</p>
+              <h3>Restorative and Cosmetic Dentistry</h3>
+              <p>Composite and glass-ionomer fillings; temporary fillings; crowns and bridges; veneers; teeth bleaching; and tooth desensitisation.</p>
             </li>
-            <li class="service-card">
+            <li class="service-card" id="root-canal-pulp">
               <span class="service-card-number">04</span>
-              <h3>Professional Teeth Cleaning</h3>
-              <p>Dental cleaning services to help remove plaque and buildup and support healthier teeth and gums.</p>
+              <h3>Root Canal and Pulp Treatment</h3>
+              <p>Pulpotomy, pulp capping, root canal treatment for single or multiple canals, and apicectomy.</p>
             </li>
-            <li class="service-card">
+            <li class="service-card" id="orthodontics">
               <span class="service-card-number">05</span>
-              <h3>Restorative Dental Care</h3>
-              <p>Dental care focused on addressing damaged or affected teeth and supporting their function and appearance.</p>
+              <h3>Orthodontics</h3>
+              <p>Orthodontic visits and adjustments; fixed appliances; ceramic and lingual braces; clear aligners; and fixed, Hawley and vacuum-formed retainers.</p>
+            </li>
+            <li class="service-card" id="prosthodontics-implants">
+              <span class="service-card-number">06</span>
+              <h3>Prosthodontics and Implants</h3>
+              <p>Removable partial dentures, zirconia crowns, and dental implants.</p>
+            </li>
+            <li class="service-card" id="dental-imaging">
+              <span class="service-card-number">07</span>
+              <h3>Dental Imaging</h3>
+              <p>Intraoral X-rays, panoramic dental radiography (OPG), CBCT scans, and cephalometric X-rays.</p>
+            </li>
+            <li class="service-card" id="periodontal-treatment">
+              <span class="service-card-number">08</span>
+              <h3>Periodontal Treatment</h3>
+              <p>Gum surgery, periodontal-pocket curettage, gingivectomy and gingivoplasty.</p>
+            </li>
+            <li class="service-card" id="oral-maxillofacial-surgery">
+              <span class="service-card-number">09</span>
+              <h3>Oral and Maxillofacial Surgery</h3>
+              <p>Facial and jaw fracture treatment; jaw reconstruction; sinus lift; cyst removal; temporomandibular joint (TMJ) surgery; and salivary-gland procedures.</p>
             </li>
           </ol>
         </div>
@@ -106,7 +146,7 @@
       <section class="services-health-section" aria-labelledby="services-health-title">
         <div class="services-health-inner">
           <div class="services-health-copy">
-            <div class="section-kicker"><span>03</span><span class="kicker-rule"></span><span>Oral health matters</span></div>
+            <div class="section-kicker"><span>04</span><span class="kicker-rule"></span><span>Oral health matters</span></div>
             <h2 id="services-health-title">Your Oral Health Deserves Attention</h2>
             <p>Taking care of your teeth and gums is an important part of your overall well-being. Regular dental visits and good oral hygiene habits can help you maintain a healthy smile.</p>
             <p>At Nora Dental Clinic, we encourage patients to seek professional guidance and make their oral health a priority.</p>
@@ -127,7 +167,7 @@
       <section class="services-contact-section" aria-labelledby="services-contact-title">
         <div class="services-contact-inner">
           <div class="services-contact-copy">
-            <div class="section-kicker section-kicker-light"><span>04</span><span class="kicker-rule"></span><span>We’re here to help</span></div>
+            <div class="section-kicker section-kicker-light"><span>05</span><span class="kicker-rule"></span><span>We’re here to help</span></div>
             <h2 id="services-contact-title">Need Dental Care?</h2>
             <p>Our team is ready to assist you with enquiries about our services and appointment availability.</p>
             <p>Contact Nora Dental Clinic today or submit an appointment request.</p>
@@ -162,6 +202,7 @@
           <a href="index.html#home">Home</a>
           <a href="about.html">About us</a>
           <a href="#services">Services</a>
+          <a href="#departments">Departments</a>
           <a href="index.html#care">Your care</a>
           <a href="team.html">Our team</a>
         </div>

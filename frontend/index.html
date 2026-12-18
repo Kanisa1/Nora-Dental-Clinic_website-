@@ -8,9 +8,10 @@
     <title>Nora Dental Clinic | A healthier smile starts here</title>
     <link rel="icon" href="../assets/logo.png" type="image/png">
     <link rel="stylesheet" href="styles.css">
+    <script src="chat-knowledge.js" defer></script>
     <script src="script.js" defer></script>
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
@@ -61,21 +62,40 @@
             <span>Your smile matters to us. Let us help you take care of it.</span>
           </div>
         </div>
-
-        <div class="hero-visual">
-          <div class="image-caption">
-            <span class="caption-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 3.5c-1.8 0-3.1 1-5 1-2 0-3.5 1.6-3.5 4 0 4.1 2.7 12.5 5.3 12.5 1.4 0 1.4-4.5 3.2-4.5s1.8 4.5 3.2 4.5c2.6 0 5.3-8.4 5.3-12.5 0-2.4-1.5-4-3.5-4-1.9 0-3.2-1-5-1Z" fill="currentColor"/></svg>
-            </span>
-            <span><strong>A welcoming environment</strong><small>Professional dental care in Kigali</small></span>
+        <div class="clinic-gallery" data-gallery role="region" aria-roledescription="carousel" aria-label="A look inside Nora Dental Clinic">
+          <div class="clinic-gallery-viewport">
+            <div class="clinic-gallery-track">
+              <figure class="clinic-gallery-slide clinic-gallery-slide-portrait" role="group" aria-roledescription="slide" aria-label="1 of 5">
+                <img src="../assets/two.jpeg" alt="Two people sitting together in the Nora Dental Clinic waiting area" width="810" height="1080" fetchpriority="high">
+                <figcaption><span>01 / GOOD COMPANY</span><strong>Feel at home with us.</strong></figcaption>
+              </figure>
+              <figure class="clinic-gallery-slide clinic-gallery-slide-portrait" role="group" aria-roledescription="slide" aria-label="2 of 5">
+                <img src="../assets/one.jpeg" alt="Two people sharing a smile in the Nora Dental Clinic waiting area" width="810" height="1080" loading="lazy">
+                <figcaption><span>02 / A LITTLE MORE AT EASE</span><strong>Smiles are always welcome.</strong></figcaption>
+              </figure>
+              <figure class="clinic-gallery-slide" role="group" aria-roledescription="slide" aria-label="3 of 5">
+                <img src="../assets/desk2.png" alt="The welcoming waiting area at Nora Dental Clinic" loading="lazy">
+                <figcaption><span>03 / THE CLINIC</span><strong>A warm welcome awaits.</strong></figcaption>
+              </figure>
+              <figure class="clinic-gallery-slide" role="group" aria-roledescription="slide" aria-label="4 of 5">
+                <img src="../assets/desk.png" alt="The reception desk at Nora Dental Clinic" loading="lazy">
+                <figcaption><span>04 / RECEPTION</span><strong>Here for you, from the start.</strong></figcaption>
+              </figure>
+              <figure class="clinic-gallery-slide" role="group" aria-roledescription="slide" aria-label="5 of 5">
+                <img src="../assets/desk3%20.png" alt="The seating area at Nora Dental Clinic" loading="lazy">
+                <figcaption><span>05 / YOUR VISIT</span><strong>A space to feel at ease.</strong></figcaption>
+              </figure>
+            </div>
           </div>
-          <div class="hero-location">
-            <span class="location-dot" aria-hidden="true"></span>
-            <span>Kigali, Gasabo</span>
+          <div class="clinic-gallery-controls" data-gallery-controls hidden>
+            <span class="gallery-label">A little look inside</span>
+            <div class="gallery-buttons">
+              <button type="button" data-gallery-prev aria-label="Previous photo">←</button>
+              <span data-gallery-count aria-live="polite">01 / 05</span>
+              <button type="button" data-gallery-next aria-label="Next photo">→</button>
+            </div>
           </div>
-          <span class="hero-scribble" aria-hidden="true">a little more at ease</span>
         </div>
-        <p class="hero-photo-credit">Illustrative photo · <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
       </section>
 
       <section class="promise-marquee" aria-label="Nora Dental Clinic values">
@@ -123,9 +143,10 @@
           <li><span>04</span><strong>Clear communication and guidance</strong></li>
           <li><span>05</span><strong>Attention to your oral health and comfort</strong></li>
         </ul>
+        <p class="home-departments-link"><a class="text-link" href="services.html#departments">Explore our dental departments <span aria-hidden="true">↗</span></a></p>
       </section>
 
-      <section class="home-health-section" aria-labelledby="health-title">
+      <section class="home-health-section" id="health" aria-labelledby="health-title">
         <div class="home-health-inner section-shell">
           <div class="home-health-copy">
             <div class="section-kicker"><span>03</span><span class="kicker-rule"></span><span>Your wellbeing</span></div>
@@ -148,12 +169,12 @@
             <div class="section-kicker section-kicker-light"><span>04</span><span class="kicker-rule"></span><span>Take the next step</span></div>
             <h2 id="contact-title">Ready to Care for<br>Your <em>Smile?</em></h2>
             <p>Your journey towards better oral health starts with a simple step.</p>
-            <p>Request an appointment with Nora Dental Clinic, and our team will contact you to discuss availability and confirm your visit.</p>
+            <p>Request a visit online, or call or email Nora Dental Clinic to discuss availability and arrange your visit.</p>
             <a class="button home-appointment-button" href="contact.html#request-visit">
               Request an Appointment
               <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.2 10h11.6M10 4.2l5.8 5.8-5.8 5.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <p class="pending-note">Please note: Submitting an appointment request does not automatically confirm your appointment.</p>
+            <p class="pending-note">An appointment request is not a confirmed appointment.</p>
           </div>
           <div class="contact-options">
             <a class="contact-option" href="tel:+250798287919">

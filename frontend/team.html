@@ -8,6 +8,7 @@
     <title>Our Team | Nora Dental Clinic</title>
     <link rel="icon" href="../assets/logo.png" type="image/png">
     <link rel="stylesheet" href="styles.css">
+    <script src="chat-knowledge.js" defer></script>
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -50,24 +51,47 @@
               <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.2 10h11.6M10 4.2l5.8 5.8-5.8 5.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
           </div>
-          <div class="team-page-art" aria-hidden="true">
-            <span class="team-page-ring team-page-ring-one"></span>
-            <span class="team-page-ring team-page-ring-two"></span>
-            <span class="team-page-spark">✳</span>
-            <div class="team-page-art-copy">
-              <span>A warm welcome</span>
-              <strong>Care that starts<br><em>with listening.</em></strong>
-            </div>
-            <span class="team-page-art-caption">NORA DENTAL CLINIC · KIGALI</span>
+          <div class="team-hero-caption">
+            <span>01 / THE PEOPLE BEHIND YOUR SMILE</span>
+            <strong>Better care starts <em>with us.</em></strong>
           </div>
         </div>
       </section>
 
-      <section class="team-portraits" aria-labelledby="team-portraits-title">
+      <section class="team-moments" aria-labelledby="team-moments-title">
+        <div class="team-moments-inner">
+          <div class="team-moments-heading">
+            <div>
+              <div class="section-kicker"><span>02</span><span class="kicker-rule"></span><span>Life at Nora</span></div>
+              <h2 id="team-moments-title">A little more <em>together.</em></h2>
+            </div>
+            <div class="team-moments-intro">
+              <p>Behind every visit is a team that cares. Get to know the people who make Nora Dental Clinic feel like a place you can call your own.</p>
+              <a class="text-link" href="#team-profiles">Meet the team <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <div class="team-moments-grid">
+            <figure class="team-moment team-moment-main">
+              <img src="../assets/team2.jpeg" alt="Members of the Nora Dental Clinic team together in the clinic waiting area" loading="lazy" width="1080" height="810">
+              <figcaption><span>01 / TOGETHER</span><strong>A team that cares.</strong></figcaption>
+            </figure>
+            <figure class="team-moment team-moment-secondary">
+              <img src="../assets/team1.jpeg" alt="Nora Dental Clinic team sharing a light-hearted moment together" loading="lazy" width="1080" height="810">
+              <figcaption><span>02 / IN GOOD COMPANY</span><strong>Good care starts with a smile.</strong></figcaption>
+            </figure>
+            <figure class="team-moment team-moment-tertiary">
+              <img src="../assets/team3.jpeg" alt="Nora Dental Clinic team members seated together in the waiting area" loading="lazy" width="1080" height="810">
+              <figcaption><span>03 / OUR EVERYDAY</span><strong>Here for each other, and for you.</strong></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="team-portraits" id="team-profiles" aria-labelledby="team-portraits-title">
         <div class="team-portraits-inner">
           <div class="team-portraits-heading">
             <div>
-              <div class="section-kicker"><span>02</span><span class="kicker-rule"></span><span>Meet your care team</span></div>
+              <div class="section-kicker"><span>03</span><span class="kicker-rule"></span><span>Meet your care team</span></div>
               <h2 id="team-portraits-title">Here to help you <em>feel at ease.</em></h2>
             </div>
             <p>At Nora Dental Clinic, our team is here to make your experience welcoming and straightforward.</p>
@@ -136,11 +160,11 @@
             </article>
             <article class="team-profile" aria-labelledby="emima-name">
               <figure class="team-profile-photo">
-                <img src="../assets/Emima.png"Portrait of BATAMURIZA Emima" loading="lazy">
+                <img src="../assets/Emima.png" alt="Portrait of BATAMURIZA Emima" loading="lazy">
               </figure>
               <div class="team-profile-details">
                 <h3 id="emima-name">BATAMURIZA Emima</h3>
-                <p class="team-profile-role">Receptionist>
+                <p class="team-profile-role">Receptionist</p>
                 <div class="team-profile-facts">
                   <div>
                     <h4>Availability</h4>
@@ -196,7 +220,7 @@
 
             <article class="team-profile" aria-labelledby="Aida-name">
               <figure class="team-profile-photo">
-                <img src="../assets/Aida.png" alt="Portrait of  Aida Niyonkuru" loading="lazy">
+                <img src="../assets/Aida.png" alt="Portrait of UWAMAHORO Aida" loading="lazy">
               </figure>
               <div class="team-profile-details">
                 <h3 id="Aida-name"> UWAMAHORO Aida</h3> 
@@ -216,10 +240,10 @@
 
             <article class="team-profile" aria-labelledby="Annet-name">
               <figure class="team-profile-photo">
-                <img src="../assets/Annet.png"Portrait of  Aida Niyonkuru" loading="lazy">
+                <img src="../assets/Annet.png" alt="Portrait of Annet Muzayire" loading="lazy">
               </figure>
               <div class="team-profile-details">
-                <h3 id="Aida-name"> Annet Muzayire</h3>
+                <h3 id="Annet-name"> Annet Muzayire</h3>
                 <p class="team-profile-role">Finance</p>
                 <div class="team-profile-facts">
                   <div>
@@ -236,10 +260,10 @@
 
             <article class="team-profile" aria-labelledby="Emelyne-name">
               <figure class="team-profile-photo">
-                <img src="../assets/Emelyne.png"Portrait of  Umutesi Emelyne " loading="lazy">
+                <img src="../assets/Emelyne.png" alt="Portrait of Dr. Umutesi Emelyne" loading="lazy">
               </figure>
               <div class="team-profile-details">
-                <h3 id="Emelyne-name"> Umutesi Emelyne </h3>
+                <h3 id="Emelyne-name">Dr. Umutesi Emelyne</h3>
                 <p class="team-profile-role">Dentist</p>
                 <div class="team-profile-facts">
                   <div>
@@ -261,7 +285,7 @@
       <section class="team-contact">
         <div class="team-contact-inner">
           <div>
-            <div class="section-kicker section-kicker-light"><span>03</span><span class="kicker-rule"></span><span>We’re here to help</span></div>
+            <div class="section-kicker section-kicker-light"><span>04</span><span class="kicker-rule"></span><span>We’re here to help</span></div>
             <h2>Have a question before your visit?</h2>
           </div>
           <a class="button button-outline team-contact-button" href="contact.html#contact-methods">
